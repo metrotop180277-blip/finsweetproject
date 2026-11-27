@@ -1,0 +1,265 @@
+body, h1, p {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    height: 80px;
+    background-color: #232536;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header-nav-ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.header-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+
+.header-nav-button {
+    margin-right: 80px;
+    width: 179px;
+    height: 56px;
+    color: black;
+    background-color: white;
+    font-size: 18px;
+    border: none;
+}
+
+.header-logo {
+    margin-left: 83px;
+}
+
+.header-nav-li-a {
+    color: white;
+}
+
+.team {
+    width: 414px;
+    height: 256px;
+    margin-left: 513px;
+    margin-right: 513px;
+    margin-bottom: 128px;
+    margin-top: 128px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.team-h1 {
+    color: #232536;
+    font-size: 36px;
+}
+
+.team-p {
+    color: #6D6E76;
+    font-size: 16px;
+    width: 405px;
+    margin-top: 16px;
+    margin-bottom: 32px;
+}
+
+.team-button {
+    background-color: #FFD050;
+    border: none;
+    width: 175px;
+    height: 56px;
+    font-size: 18px;
+    color: #232536;
+}
+
+footer {
+    height: 560px;
+    background-color: #232536;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glav-footer {
+    width: 1280px;
+    height: 445px;
+}
+
+.nav-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.footer-nav-ul {
+    display: flex;
+    gap: 24px;
+}
+
+.footer-nav-ul-li-a {
+    color: white;
+}
+
+.subscribe {
+    background-color: #4c4c4c4b;
+    height: 256px;
+    width: 1280px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 48px;
+}
+
+.subscribe-p {
+    color: white;
+    font-size: 36px;
+    width: 562px;
+    padding-left: 64px;
+}
+
+.subscribe-input {
+    margin-left: 64px;
+    width: 323px;
+    height: 56px;
+    background-color: transparent;
+    border: none;
+    color: white;
+}
+
+.subscribe-button {
+    margin-left: 24px;
+    width: 179px;
+    height: 56px;
+    border: none;
+    background-color: #FFD050;
+    color: #232536;
+    font-size: 18px;
+}
+
+.reklama {
+    color: rgba(255, 255, 255, 0.479);
+}
+
+.comment-company {
+    width: 768px;
+    height: 282px;
+    margin-left: 336px;
+    margin-top: 128px;
+    margin-bottom: 64px;
+    margin-right: 336px;
+}
+
+.comment-company-profily {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.comment-company-profily-text-h1 {
+    color: #592EA9;
+    font-size: 28px;
+}
+
+.comment-company-profily-text-p {
+    color: #6D6E76;
+    font-size: 16px;
+}
+
+.comment-company-h1 {
+    font-size: 48px;
+    margin-bottom: 34px;
+}
+
+.comment-company-company {
+    display: flex;
+    gap: 8px;
+    width: 120px;
+}
+
+.comment-company-company-h1 {
+    font-size: 24px;
+}
+
+.company-image {
+    width: 1280px;
+    height: 582px;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-bottom: 64px;
+    background-image: url(../img-blog-post/photo-of-woman-wearing-eyeglasses-3184405.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.blog-post-information {
+    width: 843px;
+    height: 910px;
+    margin-left: 299px;
+    margin-bottom: 128px;
+    margin-right: 298px;
+}
+
+.blog-post-information-two {
+    width: 1280px;
+    height: 782px;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-bottom: 128px;
+    border-bottom: 1px solid #6d6e7660;
+}
+
+.blog-post-information-two-cards {
+    display: flex;
+    width: 1280px;
+    gap: 32px;
+}
+
+.blog-post-information-two-card {
+    width: 405px;
+    height: 606px;
+}
+
+.blog-post-information-two-text {
+    font-size: 36px;
+    margin-bottom: 64px;
+}
+
+.blog-post-information-two-card-image {
+    margin-bottom: 32px;
+}
+
+.blog-post-information-two-card-text-p {
+    color: #4C4C4C;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.color-text {
+    color: #592EA9;
+}
+
+.blog-post-information-two-card-text-h1 {
+    font-size: 28px;
+    margin-bottom: 16px;
+    color: #232536;
+}
+
+.blog-post-information-two-card-text-p-two {
+    color: #23253688;
+    font-size: 16px;
+}

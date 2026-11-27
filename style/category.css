@@ -1,0 +1,360 @@
+body, h1, p {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    height: 80px;
+    background-color: #232536;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header-nav-ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.header-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+
+.header-nav-button {
+    margin-right: 80px;
+    width: 179px;
+    height: 56px;
+    color: black;
+    background-color: white;
+    font-size: 18px;
+    border: none;
+}
+
+.header-logo {
+    margin-left: 83px;
+}
+
+.header-nav-li-a {
+    color: white;
+}
+
+.team {
+    width: 414px;
+    height: 256px;
+    margin-left: 513px;
+    margin-right: 513px;
+    margin-bottom: 128px;
+    margin-top: 128px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.team-h1 {
+    color: #232536;
+    font-size: 36px;
+}
+
+.team-p {
+    color: #6D6E76;
+    font-size: 16px;
+    width: 405px;
+    margin-top: 16px;
+    margin-bottom: 32px;
+}
+
+.team-button {
+    background-color: #FFD050;
+    border: none;
+    width: 175px;
+    height: 56px;
+    font-size: 18px;
+    color: #232536;
+}
+
+footer {
+    height: 560px;
+    background-color: #232536;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.glav-footer {
+    width: 1280px;
+    height: 445px;
+}
+
+.nav-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.footer-nav-ul {
+    display: flex;
+    gap: 24px;
+}
+
+.footer-nav-ul-li-a {
+    color: white;
+}
+
+.subscribe {
+    background-color: #4c4c4c4b;
+    height: 256px;
+    width: 1280px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 48px;
+}
+
+.subscribe-p {
+    color: white;
+    font-size: 36px;
+    width: 562px;
+    padding-left: 64px;
+}
+
+.subscribe-input {
+    margin-left: 64px;
+    width: 323px;
+    height: 56px;
+    background-color: transparent;
+    border: none;
+    color: white;
+}
+
+.subscribe-button {
+    margin-left: 24px;
+    width: 179px;
+    height: 56px;
+    border: none;
+    background-color: #FFD050;
+    color: #232536;
+    font-size: 18px;
+}
+
+.reklama {
+    color: rgba(255, 255, 255, 0.479);
+}
+
+.glav-section {
+    height: 348px;
+    background-color: #F4F0F8;
+}
+
+.glav-section-text {
+    width: 515px;
+    height: 188px;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 80px;
+}
+
+.glav-section-text-h1 {
+    margin-bottom: 16px;
+    font-size: 56px;
+}
+
+.glav-section-text-p {
+    width: 515px;
+    color: #6D6E76;
+    margin-bottom: 32px;
+}
+
+.glav-section-text-1p {
+    font-size: 16px;
+    color: #232536;
+}
+
+.business-information {
+    height: 1600px;
+}
+
+.glav-business-information {
+    width: 1282px;
+    height: 1344px;
+    margin-left: 79px;
+    margin-top: 128px;
+    margin-right: 79px;
+    display: flex;
+    gap: 144px;
+}
+
+.glav-business-information-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 838px;
+    height: 1344px;
+}
+
+.glav-business-information-card {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    width: 838px;
+    height: 312px;
+}
+
+.glav-business-information-card-text-p {
+    color: #592EA9;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.glav-business-information-card-text-h1 {
+    color: #232536;
+    font-size: 36px;
+    width: 512px;
+    margin-bottom: 16px;
+}
+
+.glav-business-information-card-text-1p {
+    color: #6D6E76;
+    width: 512px;
+    font-size: 16px;
+}
+
+.glav-business-information-categories {
+    width: 298px;
+    height: 840px;
+}
+
+.glav-business-information-categories-h1 {
+    font-size: 36px;
+    color: #232536;
+    margin-bottom: 40px;
+}
+
+.business-information-categories {
+    width: 298px;
+    height: 752px;
+}
+
+.business-information-categories-company-cards {
+    width: 296px;
+    height: 456px;
+    margin-bottom: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.business-information-categories-company-card {
+    display: flex;
+    gap: 16px;
+    width: 296px;
+    height: 96px;
+    align-items: center;
+    border: 1.5px solid #C1C1C3;
+}
+
+.business-information-categories-company-card-image {
+    margin-left: 24px;
+}
+
+#qwerty {
+    background-color: #FFD050;
+    border: none;
+}
+
+.business-information-categories-h1 {
+    margin-bottom: 24px;
+    font-size: 36px;
+    color: #232536;
+}
+
+.business-information-categories-button {
+    gap: 16px;
+    width: 303px;
+    height: 176px;
+}
+
+.business-information-categories-button-business {
+    width: 133px;
+    height: 48px;
+    border-radius: 28px;
+    background-color: transparent;
+    border: 2px solid #6D6E76;
+    opacity: 70%;
+    font-size: 14px;
+    color: #232536;
+    margin-bottom: 16px;
+    margin-right: 16px;
+}
+
+.business-information-categories-button-experience {
+    width: 149px;
+    height: 48px;
+    border-radius: 28px;
+    background-color: transparent;
+    border: 2px solid #6D6E76;
+    opacity: 70%;
+    font-size: 14px;
+    color: #232536;
+}
+
+.business-information-categories-button-screen {
+    width: 101px;
+    height: 48px;
+    border-radius: 28px;
+    background-color: transparent;
+    border: 2px solid #6D6E76;
+    opacity: 70%;
+    font-size: 14px;
+    color: #232536;
+    margin-bottom: 16px;
+    margin-right: 16px;
+}
+
+.business-information-categories-button-technology {
+    width: 181px;
+    height: 48px;
+    border-radius: 28px;
+    background-color: transparent;
+    border: 2px solid #6D6E76;
+    opacity: 70%;
+    font-size: 14px;
+    color: #232536;
+}
+
+.business-information-categories-button-marketing {
+    width: 178px;
+    height: 48px;
+    border-radius: 28px;
+    background-color: transparent;
+    border: 2px solid #6D6E76;
+    opacity: 70%;
+    font-size: 14px;
+    color: #232536;
+    margin-right: 16px;
+}
+
+.business-information-categories-button-life {
+    width: 104px;
+    height: 48px;
+    border-radius: 28px;
+    background-color: transparent;
+    border: 2px solid #6D6E76;
+    opacity: 70%;
+    font-size: 14px;
+    color: #232536;
+}
